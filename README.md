@@ -17,7 +17,7 @@ Solves the Ludobros crossword puzzle game automatically from a screenshot. Detec
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/nozomi-it-dev/Crossword-Solver.git
+   git clone https://github.com/NsamaX/Crossword-Solver.git
    ```
 
 2. **Prerequisites**
@@ -46,6 +46,6 @@ Solves the Ludobros crossword puzzle game automatically from a screenshot. Detec
 | File | Any `.png` screenshot of the Ludobros crossword game |
 | Output | Space-separated list of words, e.g. `TROUBLE RANGE PROCESS SISTER INFORMATION` |
 
-## License
+## Disclaimer
 
-This project is licensed under the **MIT License**.
+This is an unofficial project, not affiliated with or endorsed by Ludobros or the game's developer. All game names and trademarks belong to their respective owners.
